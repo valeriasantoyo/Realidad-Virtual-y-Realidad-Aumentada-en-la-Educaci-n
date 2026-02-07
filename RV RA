@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Realidad Virtual y Aumentada en Educación | UNADE</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      margin: 0;
+      background-color: #f4f6f8;
+      line-height: 1.8;
+    }
+    header {
+      background-color: #0a1f44;
+      color: white;
+      padding: 30px;
+      text-align: center;
+    }
+    header img {
+      max-width: 280px;
+      margin-bottom: 15px;
+    }
+    nav {
+      background-color: #132f63;
+      padding: 10px;
+    }
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    nav ul li {
+      margin: 6px 12px;
+    }
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav ul li a:hover {
+      text-decoration: underline;
+    }
+    section {
+      background-color: white;
+      margin: 20px;
+      padding: 35px;
+      border-radius: 8px;
+    }
+    h2 {
+      color: #0a1f44;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+    th, td {
+      border: 1px solid #999;
+      padding: 12px;
+      text-align: center;
+    }
+    th {
+      background-color: #e3ebf6;
+    }
+    footer {
+      background-color: #0a1f44;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Realidad Virtual y Realidad Aumentada en la Educación</h1>
+  <p><strong>Universidad:</strong> Universidad de Alta Dirección y Emprendimiento (UNADE)</p>
+  <p><strong>Programa:</strong> [Doctorado]</p>
+  <p><strong>Asignatura:</strong> [ECOSISTEMA DIGITAL Y TECNOLOGIAS DISRUPTIVAS]</p>
+  <p><strong>Alumno(s):</strong> [Karen Valeria Santoyo Ramos]</p>
+  <p><strong>Docente:</strong> [Dr. Cesar Robledo Jimenez]</p>
+  <p><strong>Lugar y fecha:</strong> [Aguascalientes, 06 de febrero 2026]</p>
+</header>
+
+<nav>
+  <ul>
+    <li><a href="#introduccion">Introducción</a></li>
+    <li><a href="#conceptos">¿Qué es RV y RA?</a></li>
+    <li><a href="#caracteristicas">Características</a></li>
+    <li><a href="#comparativa">Tabla comparativa</a></li>
+    <li><a href="#impacto">Impacto educativo</a></li>
+    <li><a href="#video">Video</a></li>
+    <li><a href="#caso">Caso real</a></li>
+    <li><a href="#conclusiones">Conclusiones</a></li>
+    <li><a href="#referencias">Referencias</a></li>
+  </ul>
+</nav>
+
+<section id="introduccion">
+  <h2>Introducción</h2>
+  <p>
+    La incorporación de tecnologías emergentes en los sistemas educativos ha generado una transformación significativa en los procesos de enseñanza y aprendizaje. En este contexto, la Realidad Virtual (RV) y la Realidad Aumentada (RA) se posicionan como herramientas innovadoras con un alto potencial pedagógico, al permitir experiencias inmersivas, interactivas y contextualizadas.
+  </p>
+  <p>
+    Desde una perspectiva constructivista y del aprendizaje experiencial, estas tecnologías favorecen la participación activa del estudiante, la exploración autónoma del conocimiento y la comprensión profunda de conceptos abstractos. Su implementación resulta especialmente relevante en la educación superior y el posgrado, donde se busca el desarrollo de competencias profesionales, pensamiento crítico y toma de decisiones.
+  </p>
+  <p>
+    Estudios recientes destacan que el uso de entornos virtuales inmersivos mejora la motivación, la retención del conocimiento y la transferencia del aprendizaje a contextos reales, lo que convierte a la RV y la RA en recursos estratégicos para la innovación educativa contemporánea (Radianti et al., 2020; Makransky & Petersen, 2019).
+  </p>
+</section>
+
+<section id="conceptos">
+  <h2>¿Qué es la Realidad Virtual (RV) y la Realidad Aumentada (RA)?</h2>
+  <p>
+    <strong>Realidad Virtual (RV):</strong> Tecnología que permite la creación de entornos digitales tridimensionales completamente simulados, en los cuales el usuario puede interactuar de manera inmersiva mediante dispositivos especializados como visores de realidad virtual.
+  </p>
+  <p>
+    <strong>Realidad Aumentada (RA):</strong> Tecnología que superpone información digital al entorno físico en tiempo real, integrando elementos virtuales como imágenes, modelos 3D o textos sin sustituir completamente la realidad.
+  </p>
+</section>
+
+<section id="caracteristicas">
+  <h2>Características de la RV y la RA</h2>
+  <ul>
+    <li>Alto nivel de interactividad y participación del estudiante.</li>
+    <li>Aprendizaje experiencial y significativo.</li>
+    <li>Visualización avanzada de contenidos complejos.</li>
+    <li>Simulación de escenarios reales en entornos controlados.</li>
+    <li>Aplicación flexible en distintos niveles educativos.</li>
+  </ul>
+</section>
+
+<section id="comparativa">
+  <h2>Tabla Comparativa de la RV y la RA</h2>
+  <table>
+    <tr>
+      <th>Criterio</th>
+      <th>Realidad Virtual</th>
+      <th>Realidad Aumentada</th>
+    </tr>
+    <tr>
+      <td>Entorno</td>
+      <td>Totalmente virtual</td>
+      <td>Real con elementos digitales</td>
+    </tr>
+    <tr>
+      <td>Nivel de inmersión</td>
+      <td>Alto</td>
+      <td>Medio</td>
+    </tr>
+    <tr>
+      <td>Aplicación educativa</td>
+      <td>Simulación, entrenamiento y práctica segura</td>
+      <td>Apoyo visual y contextualización</td>
+    </tr>
+  </table>
+</section>
+
+<section id="impacto">
+  <h2>Impacto de la RV y la RA en la Educación</h2>
+  <p>
+    La RV y la RA han demostrado un impacto positivo en la educación al facilitar la comprensión de contenidos abstractos, mejorar la retención del aprendizaje y fomentar la motivación intrínseca. En educación superior, estas tecnologías permiten entrenamientos seguros, repetibles y alineados con modelos de formación basada en competencias.
+  </p>
+</section>
+
+<section id="video">
+  <h2>Video: Caso Práctico de RV y RA en Educación</h2>
+  <p>
+    <a href="https://www.youtube.com/watch?v=IzAuGa7YKeU">
+      Ver video sobre aplicación educativa de la Realidad Virtual y Aumentada
+    </a>
+  </p>
+</section>
+
+<section id="caso">
+  <h2>Caso Real Documentado</h2>
+  <p>
+    Un caso real ampliamente documentado es el uso de la Realidad Virtual en la formación médica y anatómica. Plataformas como Google Expeditions y simuladores clínicos permiten a los estudiantes explorar estructuras anatómicas en tres dimensiones, practicar procedimientos y desarrollar habilidades profesionales en entornos seguros.
+  </p>
+  <p>
+    Los resultados reportan mejoras en la comprensión espacial, el desempeño académico y la motivación, evidenciando la efectividad pedagógica de la RV en contextos educativos avanzados.
+  </p>
+</section>
+
+<section id="conclusiones">
+  <h2>Conclusiones</h2>
+  <p>
+    La Realidad Virtual y la Realidad Aumentada constituyen herramientas tecnológicas con un alto potencial transformador para la educación. Su correcta integración pedagógica favorece el aprendizaje significativo, el desarrollo de competencias y la innovación curricular en la educación superior.
+  </p>
+  <p>
+    No obstante, su implementación requiere planeación didáctica, capacitación docente y acceso equitativo a recursos tecnológicos. Cuando estos elementos se articulan adecuadamente, la RV y la RA se consolidan como pilares de la educación del siglo XXI.
+  </p>
+</section>
+
+<section id="referencias">
+  <h2>Referencias Bibliográficas (APA 7)</h2>
+  <ul>
+    <li>Azuma, R. (1997). A survey of augmented reality. <em>Presence</em>, 6(4), 355–385.</li>
+    <li>Makransky, G., & Petersen, G. B. (2019). Immersive virtual reality and learning. <em>Educational Psychology Review</em>, 31(4), 991–1017.</li>
+    <li>Radianti, J., Majchrzak, T. A., Fromm, J., & Wohlgenannt, I. (2020). Immersive virtual reality applications for higher education. <em>Education and Information Technologies</em>, 25, 2527–2545.</li>
+  </ul>
+</section>
+
+<footer>
+  <p>Universidad de Alta Dirección y Emprendimiento | Trabajo académico | 2026</p>
+</footer>
+
+</body>
+</html>
